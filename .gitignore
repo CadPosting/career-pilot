@@ -1,0 +1,6 @@
+# personal data never belongs in this repo
+career-pilot-data/
+*.bak
+*.html.out
+__pycache__/
+.internal/

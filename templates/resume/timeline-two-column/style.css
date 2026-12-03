@@ -1,0 +1,42 @@
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "MontserratL"; src: url("fonts/Montserrat-Bold.ttf"); font-weight: 700; font-style: normal; }
+/* Mirrors Canva "General CV 26": Montserrat, A4, 2 columns, timeline rails with dots. */
+:root { --ink: #111; --muted: #333; --rail: #222; --fs: 8.6pt; }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: MontserratL, Arial, sans-serif; color: var(--ink); font-size: var(--fs); line-height: 1.38; }
+.page { width: 210mm; height: 297mm; padding: 10mm 11mm 8mm 12mm; overflow: hidden; page-break-after: always; }
+.page--2 { padding-top: 14mm; }
+.hero { display: flex; align-items: center; gap: 9mm; padding-bottom: 6mm; border-bottom: 1px solid #999; margin-bottom: 4mm; }
+.hero__photo { width: 34mm; height: 37mm; object-fit: cover; border-radius: 50%; }
+.hero__name { font-size: 25pt; font-weight: 600; letter-spacing: .5px; }
+.hero__title { font-size: 12pt; letter-spacing: 1px; margin-top: 2mm; }
+.cols { display: grid; grid-template-columns: 1.05fr 1fr; column-gap: 9mm; }
+.col { position: relative; padding-left: 5mm; }
+/* rail starts at the centre of the first section dot, never above it */
+.col::before { content: ""; position: absolute; left: 0; top: 3mm; bottom: 0; width: 0; border-left: 1.2px solid var(--rail); }
+.sec { position: relative; font-size: 12.5pt; font-weight: 500; line-height: 6mm; margin: 3mm 0 2.5mm; }
+.sec::before { content: ""; position: absolute; left: calc(-5mm - 2.9px); top: 3mm; width: 7px; height: 7px; margin-top: -3.5px; background: var(--rail); border-radius: 50%; }
+.col > .sec:first-child { margin-top: 0; }
+.about { margin-bottom: 1mm; }
+.job { margin-bottom: 2.6mm; }
+.job__date { font-weight: 600; }
+.job__org { font-style: italic; }
+.job__role { font-weight: 600; }
+ul { padding-left: 4mm; margin-top: .6mm; }
+li { margin-bottom: .6mm; }
+.skills, .langs, .contact { list-style: none; padding-left: 4mm; }
+.skills li { padding-left: 3mm; text-indent: -3mm; }
+.skills li::before { content: "•"; display: inline-block; width: 3mm; text-indent: 0; }
+.edu { margin-bottom: 2mm; }
+.edu__h { font-weight: 600; }
+.edu p:not(.edu__h) { padding-left: 4mm; }
+.i { font-style: italic; }
+.langs li { margin-bottom: 1mm; }
+.contact { padding-left: 2mm; }
+.contact li { display: flex; align-items: flex-start; gap: 3mm; margin-bottom: 1.8mm; }
+.contact svg { flex: none; width: 4.2mm; height: 4.2mm; }

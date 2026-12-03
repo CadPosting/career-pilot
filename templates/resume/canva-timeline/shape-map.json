@@ -1,0 +1,487 @@
+{
+ "page": "A4 portrait, 2 slides = 2 pages",
+ "font": "Montserrat",
+ "photo": "ppt/media/image1.png (replace the image, keep size 360x394)",
+ "shapes": [
+  {
+   "slide": 1,
+   "shape": "TextBox 46",
+   "placeholder": "YOUR NAME",
+   "left_mm": 49.5,
+   "top_mm": 18.4,
+   "width_mm": 128.6
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 47",
+   "placeholder": "YOUR JOB TITLE",
+   "left_mm": 50.5,
+   "top_mm": 33.8,
+   "width_mm": 112.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 48",
+   "placeholder": "ABOUT ME",
+   "left_mm": 24.1,
+   "top_mm": 52.5,
+   "width_mm": 39.7
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 50",
+   "placeholder": "Describe what you did, the tools you used and the result it ",
+   "left_mm": 24.1,
+   "top_mm": 62.6,
+   "width_mm": 78.4
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 49",
+   "placeholder": "WORK EXPERIENCES",
+   "left_mm": 23.9,
+   "top_mm": 113.1,
+   "width_mm": 71.4
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 51",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 24.6,
+   "top_mm": 123.3,
+   "width_mm": 75.7
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 54",
+   "placeholder": "Detail",
+   "left_mm": 24.6,
+   "top_mm": 128.7,
+   "width_mm": 43.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 52",
+   "placeholder": "Organisation",
+   "left_mm": 24.6,
+   "top_mm": 134.1,
+   "width_mm": 89.2
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 53",
+   "placeholder": "Describe what you did, the tools you used and the result it ",
+   "left_mm": 29.4,
+   "top_mm": 139.7,
+   "width_mm": 78.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 87",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 24.1,
+   "top_mm": 186.6,
+   "width_mm": 68.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 88",
+   "placeholder": "Organisation",
+   "left_mm": 24.1,
+   "top_mm": 191.9,
+   "width_mm": 68.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 89",
+   "placeholder": "Organisation",
+   "left_mm": 24.1,
+   "top_mm": 197.4,
+   "width_mm": 68.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 90",
+   "placeholder": "Describe what you did, the tools you used and the result it ",
+   "left_mm": 28.5,
+   "top_mm": 203.5,
+   "width_mm": 79.6
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 80",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 24.6,
+   "top_mm": 227.4,
+   "width_mm": 78.4
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 83",
+   "placeholder": "Organisation",
+   "left_mm": 24.6,
+   "top_mm": 232.8,
+   "width_mm": 50.9
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 81",
+   "placeholder": "Organisation",
+   "left_mm": 24.6,
+   "top_mm": 238.2,
+   "width_mm": 50.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 82",
+   "placeholder": "Describe what you did, the tools you used and the result it ",
+   "left_mm": 29.4,
+   "top_mm": 243.6,
+   "width_mm": 78.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 55",
+   "placeholder": "SKILLS",
+   "left_mm": 124.6,
+   "top_mm": 54.1,
+   "width_mm": 32.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 56",
+   "placeholder": "Organisation",
+   "left_mm": 136.2,
+   "top_mm": 64.6,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 57",
+   "placeholder": "Organisation",
+   "left_mm": 136.1,
+   "top_mm": 69.7,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 58",
+   "placeholder": "Organisation",
+   "left_mm": 136.2,
+   "top_mm": 74.8,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 59",
+   "placeholder": "Organisation",
+   "left_mm": 136.2,
+   "top_mm": 79.9,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 60",
+   "placeholder": "Organisation",
+   "left_mm": 136.2,
+   "top_mm": 85.0,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 62",
+   "placeholder": "Organisation",
+   "left_mm": 136.2,
+   "top_mm": 90.1,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 61",
+   "placeholder": "Organisation",
+   "left_mm": 136.1,
+   "top_mm": 95.3,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 63",
+   "placeholder": "EDUCATION HISTORY",
+   "left_mm": 124.6,
+   "top_mm": 111.5,
+   "width_mm": 73.9
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 64",
+   "placeholder": "SCHOOL NAME YYYY - YYYY",
+   "left_mm": 128.8,
+   "top_mm": 122.5,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 68",
+   "placeholder": "Organisation\nGPA- 0.00\nCity, Country",
+   "left_mm": 134.0,
+   "top_mm": 128.0,
+   "width_mm": 58.8
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 65",
+   "placeholder": "SCHOOL NAME YYYY - YYYY",
+   "left_mm": 128.8,
+   "top_mm": 144.3,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 69",
+   "placeholder": "GPA- 0.00\nCity, Country",
+   "left_mm": 133.8,
+   "top_mm": 149.9,
+   "width_mm": 50.1
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 66",
+   "placeholder": "SCHOOL NAME YYYY - YYYY",
+   "left_mm": 128.8,
+   "top_mm": 166.4,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 70",
+   "placeholder": "Organisation\nCity, Country",
+   "left_mm": 133.8,
+   "top_mm": 172.1,
+   "width_mm": 68.7
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 67",
+   "placeholder": "SCHOOL NAME YYYY - YYYY",
+   "left_mm": 128.8,
+   "top_mm": 184.6,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 71",
+   "placeholder": "Organisation\nGrades- your grades\nCity, Country",
+   "left_mm": 134.5,
+   "top_mm": 190.2,
+   "width_mm": 60.2
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 72",
+   "placeholder": "LANGUAGES",
+   "left_mm": 124.7,
+   "top_mm": 212.8,
+   "width_mm": 73.9
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 73",
+   "placeholder": "LANGUAGE - LEVEL",
+   "left_mm": 128.8,
+   "top_mm": 223.8,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 75",
+   "placeholder": "LANGUAGE - LEVEL",
+   "left_mm": 129.1,
+   "top_mm": 230.0,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 74",
+   "placeholder": "LANGUAGE - LEVEL",
+   "left_mm": 129.1,
+   "top_mm": 236.2,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 1,
+   "shape": "TextBox 76",
+   "placeholder": "LANGUAGE - LEVEL",
+   "left_mm": 129.3,
+   "top_mm": 242.3,
+   "width_mm": 63.5
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 28",
+   "placeholder": "WORK EXPERIENCES",
+   "left_mm": 21.0,
+   "top_mm": 20.2,
+   "width_mm": 71.4
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 44",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 22.3,
+   "top_mm": 34.3,
+   "width_mm": 68.8
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 47",
+   "placeholder": "Organisation",
+   "left_mm": 22.3,
+   "top_mm": 39.7,
+   "width_mm": 84.1
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 45",
+   "placeholder": "Organisation",
+   "left_mm": 22.3,
+   "top_mm": 45.0,
+   "width_mm": 50.5
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 46",
+   "placeholder": "Organisation\nDescribe what you did, the tools you used and t",
+   "left_mm": 26.7,
+   "top_mm": 51.1,
+   "width_mm": 79.8
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 35",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 22.3,
+   "top_mm": 101.2,
+   "width_mm": 57.0
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 38",
+   "placeholder": "Organisation",
+   "left_mm": 22.3,
+   "top_mm": 106.6,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 36",
+   "placeholder": "Organisation",
+   "left_mm": 22.3,
+   "top_mm": 112.0,
+   "width_mm": 38.7
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 37",
+   "placeholder": "Describe what you did, the tools you used and the result it ",
+   "left_mm": 26.7,
+   "top_mm": 118.1,
+   "width_mm": 79.8
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 39",
+   "placeholder": "WORK EXPERIENCES",
+   "left_mm": 120.6,
+   "top_mm": 21.8,
+   "width_mm": 71.4
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 40",
+   "placeholder": "MMM YYYY - MMM YYYY",
+   "left_mm": 122.6,
+   "top_mm": 34.3,
+   "width_mm": 57.0
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 43",
+   "placeholder": "Organisation",
+   "left_mm": 122.6,
+   "top_mm": 39.7,
+   "width_mm": 66.1
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 41",
+   "placeholder": "Detail",
+   "left_mm": 122.6,
+   "top_mm": 45.0,
+   "width_mm": 38.7
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 42",
+   "placeholder": "Highlight: Describe what you did, the tools you used and the",
+   "left_mm": 127.0,
+   "top_mm": 51.1,
+   "width_mm": 79.8
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 29",
+   "placeholder": "CONTACT",
+   "left_mm": 122.2,
+   "top_mm": 142.8,
+   "width_mm": 39.8
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 30",
+   "placeholder": "+00 000 000 0000",
+   "left_mm": 139.5,
+   "top_mm": 153.2,
+   "width_mm": 38.0
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 31",
+   "placeholder": "name@example.com",
+   "left_mm": 139.9,
+   "top_mm": 162.2,
+   "width_mm": 56.6
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 32",
+   "placeholder": "linkedin.com/in/your-name",
+   "left_mm": 140.3,
+   "top_mm": 171.1,
+   "width_mm": 59.2
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 34",
+   "placeholder": "github.com/your-name",
+   "left_mm": 140.3,
+   "top_mm": 179.6,
+   "width_mm": 59.2
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 33",
+   "placeholder": "City, Country\nCity, Country",
+   "left_mm": 139.5,
+   "top_mm": 187.4,
+   "width_mm": 49.3
+  },
+  {
+   "slide": 2,
+   "shape": "TextBox 48",
+   "placeholder": "yourwebsite.com",
+   "left_mm": 139.5,
+   "top_mm": 205.5,
+   "width_mm": 56.6
+  }
+ ]
+}

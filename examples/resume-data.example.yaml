@@ -1,0 +1,48 @@
+# Fictional person. Copy to your data folder and replace everything.
+name: Alex Morgan
+headline: Software Engineer
+pages: 1
+email: alex.morgan@example.com
+phone: +1 555 0100
+linkedin: linkedin.com/in/alex-morgan-example
+github: github.com/alex-morgan-example
+address: Springfield
+summary: >-
+  Final-year Computer Science student who builds web apps and small ML tools.
+  Two internships, one shipped open-source library, comfortable working with clients.
+experience:
+  - company: Example Robotics
+    role: Software Engineering Intern
+    location: Remote
+    start: 2025-06
+    end: 2025-09
+    bullets:
+      - Built an internal dashboard in **React** and TypeScript used by the support team.
+      - Wrote integration tests that caught two release-blocking bugs.
+projects:
+  - name: Tiny Planner
+    date: 2024
+    bullets:
+      - Open-source task planner (Python, SQLite) with a command-line interface.
+research:
+  - org: Springfield University
+    role: Undergraduate thesis
+    start: 2025
+    end: 2026
+    status: under review
+    bullets:
+      - Compared lightweight anomaly-detection models on a public network dataset.
+skills:
+  - { group: Languages, items: [Python, TypeScript, SQL] }
+  - { group: Tools, items: [Git, Docker, PostgreSQL] }
+education:
+  - school: Springfield University
+    degree: BSc Computer Science
+    start: 2022
+    end: 2026
+    detail: "**GPA-** 3.4/4.0"
+languages:
+  - { language: English, level: Native }
+  - { language: Spanish, level: B1 }
+references:
+  - { name: Dr. Jamie Lee, title: Associate Professor, org: Springfield University, email: j.lee@example.edu }

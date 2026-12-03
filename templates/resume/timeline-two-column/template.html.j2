@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ r.name }} CV</title>
+<link rel="stylesheet" href="{{ css_href }}">
+</head>
+<body>
+{%- macro md(t) %}{{ t | e | bold }}{% endmacro %}
+
+{%- macro timeline(items) %}
+  {%- for it in items %}
+  <div class="job">
+    {%- set d = it.date or ((it.start ~ ' - ' ~ (it.end or 'Present')) | upper if it.start) %}
+    {%- set o = it.org or it.company or it.school %}
+    {%- if d %}<p class="job__date">{{ d }}{{ ' · ' ~ it.status | upper if it.status and not it.date }}</p>{% endif %}
+    {%- if o %}<p class="job__org">{{ o }}{{ ' · ' ~ it.location if it.location and not it.org }}</p>{% endif %}
+    {%- if it.name and not it.role %}<p class="job__role">{{ it.name }}</p>{% endif %}
+    {%- if it.role %}<p class="job__role">{{ it.role }}</p>{% endif %}
+    {%- if it.bullets %}
+    <ul>{% for b in it.bullets %}<li>{{ md(b) }}</li>{% endfor %}</ul>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+{%- endmacro %}
+
+{%- macro section(key) %}
+  {%- set title = (r.titles or {}).get(key, key.replace('_', ' ').upper()) %}
+  {%- set data = r.get(key) %}
+  {%- if key == 'summary' and data %}
+    <h2 class="sec">{{ (r.titles or {}).get('summary', 'ABOUT ME') }}</h2>
+    <p class="about">{{ md(data) }}</p>
+  {%- elif key == 'skills' and data %}
+    <h2 class="sec">{{ title }}</h2>
+    <ul class="skills">
+    {%- for s in data %}
+      {%- if s is mapping %}<li><b>{{ s.group }}:</b> {{ s['items'] | join(', ') }}</li>
+      {%- else %}<li>{{ s }}</li>{% endif %}
+    {%- endfor %}
+    </ul>
+  {%- elif key == 'education' and data %}
+    <h2 class="sec">{{ title }}</h2>
+    {%- for e in data %}
+    <div class="edu"><p class="edu__h">{{ e.school | upper }} {{ e.start ~ ' - ' if e.start }}{{ e.end }}</p>
+      {%- if e.degree %}<p class="i">{{ e.degree }}</p>{% endif %}
+      {%- if e.detail %}<p>{{ md(e.detail) }}</p>{% endif %}
+      {%- if e.location %}<p class="i">{{ e.location }}</p>{% endif %}</div>
+    {%- endfor %}
+  {%- elif key == 'certifications' and data %}
+    <h2 class="sec">{{ title }}</h2>
+    {%- for c in data %}
+    <div class="edu"><p class="edu__h">{{ c.issuer | upper }}{{ ' · ' ~ c.date | upper if c.date }}</p><p class="i">{{ c.name }}</p></div>
+    {%- endfor %}
+  {%- elif key == 'languages' and data %}
+    <h2 class="sec">{{ title }}</h2>
+    <ul class="langs">{% for l in data %}<li><b>{{ l.language | upper }}</b> - {{ l.level | upper }}</li>{% endfor %}</ul>
+  {%- elif key == 'references' and data %}
+    <h2 class="sec">{{ title }}</h2>
+    {%- for p in data %}
+    <div class="edu"><p class="edu__h">{{ p.name }}</p>
+      {%- if p.title or p.org %}<p class="i">{{ [p.title, p.org] | select | join(', ') }}</p>{% endif %}
+      {%- if p.email %}<p>{{ p.email }}</p>{% endif %}</div>
+    {%- endfor %}
+  {%- elif key == 'contact' %}
+    <h2 class="sec">{{ title }}</h2>
+    <ul class="contact">
+      {%- for k in ['phone', 'email', 'linkedin', 'github', 'address', 'website'] %}
+        {%- if r.get(k) %}<li>{{ icons[k] | safe }}<span>{{ r.get(k) }}</span></li>{% endif %}
+      {%- endfor %}
+      {%- if r.location and not r.address %}<li>{{ icons['address'] | safe }}<span>{{ r.location }}</span></li>{% endif %}
+      {%- for l in (r.links or []) %}
+        {%- set k = l.name | lower %}
+        {%- if l.url and not r.get(k) %}<li>{{ (icons[k] if k in icons else icons['website']) | safe }}<span>{{ l.url }}</span></li>{% endif %}
+      {%- endfor %}
+    </ul>
+  {%- elif data %}
+    <h2 class="sec">{{ title }}</h2>
+    {{ timeline(data) }}
+  {%- endif %}
+{%- endmacro %}
+
+{%- for pg in r.layout %}
+<section class="page{{ ' page--2' if not loop.first }}">
+  {%- if loop.first %}
+  <header class="hero">
+    {%- if photo_src %}<img class="hero__photo" src="{{ photo_src }}" alt="{{ r.name }}">{% endif %}
+    <div>
+      <h1 class="hero__name">{{ r.name | upper }}</h1>
+      {%- if r.headline %}<p class="hero__title">{{ r.headline | upper }}</p>{% endif %}
+    </div>
+  </header>
+  {%- endif %}
+  <div class="cols">
+    <div class="col col--main">{% for k in pg.left %}{{ section(k) }}{% endfor %}</div>
+    <div class="col col--side">{% for k in pg.right %}{{ section(k) }}{% endfor %}</div>
+  </div>
+</section>
+{%- endfor %}
+</body>
+</html>
